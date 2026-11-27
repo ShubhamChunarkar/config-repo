@@ -1,5 +1,5 @@
 global:
-  message : Welcome to global microservices Environment!!
+  message: Welcome to global microservices Environment!!
   logging:
     level:
       root: INFO
